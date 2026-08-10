@@ -1,0 +1,40 @@
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User { 
+  id    Int     @id @default(autoincrement())
+  createdAt DateTime @default(now()) 
+  email String  @unique
+  passwordHash String
+  username  String?
+  decks Deck[]
+} 
+
+model Deck { 
+  id        Int     @id @default(autoincrement()) 
+  title     String
+  createdAt DateTime @default(now())
+
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade) 
+  userId  Int
+
+  cards Card[]
+
+} 
+
+model Card {
+  id        Int     @id @default(autoincrement()) 
+  front     String
+  back      String
+  createdAt DateTime @default(now())
+
+  deck    Deck    @relation(fields: [deckId], references: [id], onDelete: Cascade) 
+  deckId  Int
+}

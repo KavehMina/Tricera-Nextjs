@@ -1,0 +1,45 @@
+.account {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  width: 100%;
+  padding: 1rem 0 2rem;
+}
+
+.account > div {
+  display: flex;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  border-radius: var(--radius);
+  padding: 2rem;
+  width: 50%;
+}
+.account-fields {
+}
+.account-info {
+}
+
+.account-delete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  border-radius: var(--radius);
+  padding: 2rem;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.account-delete span {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.account-delete h4 {
+  padding-bottom: 0.5rem;
+}
+
+.account-form {
+  width: 100%;
+}

@@ -1,0 +1,55 @@
+.menu-dropdown {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--background);
+  padding-block: 0.75rem;
+}
+
+.menu-item {
+  all: unset;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  min-width: 5rem;
+}
+.menu-item:hover {
+  background-color: var(--surface);
+}
+
+.menu-item-label {
+  color: var(--text-muted);
+}
+.menu-item-label:hover {
+}
+.menu-target {
+  display: none;
+}
+.menu-overlay {
+  display: none;
+}
+
+.menu-divider {
+  display: none;
+}
+.menu-label {
+  display: none;
+}
+
+.menu-item-section {
+  display: flex;
+}
+
+.menu-item-indicator {
+  display: none;
+}
+.menu-chevron {
+  display: nones;
+}
+.menu-search {
+  display: none;
+}

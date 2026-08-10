@@ -1,0 +1,50 @@
+.tabs-root {
+  display: flex;
+  flex-direction: column;
+}
+.tabs-list {
+  display: flex;
+  margin: 1.25rem 1.25rem 0;
+  padding: 0.25rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  list-style: none;
+}
+.tabs-panel {
+  padding: 1.25rem 1.5rem 1.5rem;
+  outline: none;
+}
+.tabs-panel:focus-visible {
+  outline: none;
+}
+.tabs-tab {
+  flex: 1;
+  height: 2.25rem;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    0.15s,
+    color 0.15s;
+}
+.tabs-tab:hover {
+  color: var(--text);
+}
+
+.tabs-tab[data-active="true"] {
+  background: var(--surface-3);
+  color: var(--text);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.tabs-tab:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+.tabs-tab-label {
+}

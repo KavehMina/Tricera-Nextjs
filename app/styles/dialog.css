@@ -1,0 +1,39 @@
+.dialog-fields {
+  display: flex;
+  align-items: center;
+  min-height: 80px;
+  gap: 2rem;
+  padding: 1rem 2rem;
+}
+
+.dialog-action {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  padding: 1rem 1rem;
+}
+
+/* mantine dialog */
+.dialog-root {
+  position: fixed;
+  bottom: 2rem;
+  left: 2rem;
+  z-index: 3;
+}
+.snackbar {
+  display: flex;
+  max-width: 400px;
+  padding: 1rem 2rem;
+  border-radius: var(--radius-sm);
+}
+
+.err {
+  color: var(--danger-hover);
+  border: 1px solid var(--danger);
+  background-color: var(--danger-soft);
+}
+.succ {
+  color: var(--accent);
+  border: 1px solid var(--accent-hover);
+  background-color: var(--accent-soft);
+}

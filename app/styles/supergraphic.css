@@ -1,0 +1,135 @@
+:root {
+  --c1: #018850;
+  --c2: #002c47;
+  --c3: #01111a;
+  --h: 1.5rem;
+  --h-b: calc(sqrt(2) * var(--h));
+  --w-a: 75vw;
+  --w-b: 12vw;
+  --w-c: 100vw;
+  --deg: -45deg;
+  --deg-rev: 45deg;
+  --bg: linear-gradient(
+    var(--c1) 0%,
+    var(--c1) 25%,
+    transparent 25%,
+    transparent 37%,
+    var(--c2) 37%,
+    var(--c2) 62%,
+    transparent 62%,
+    transparent 74%,
+    var(--c3) 74%,
+    var(--c3) 99%,
+    transparent 99%,
+    transparent 100%
+  );
+}
+
+.supergraphic {
+  position: fixed;
+  bottom: calc(var(--h-b) - var(--h));
+  left: 75vw;
+
+  width: var(--w-b);
+  height: var(--h-b);
+
+  transform: rotate(var(--deg));
+  transform-origin: 0% 100%;
+
+  background: var(--bg);
+
+  z-index: 1;
+}
+
+.supergraphic::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--h-b) - var(--h));
+  right: var(--w-b);
+
+  width: var(--w-a);
+  height: var(--h);
+
+  transform: rotate(var(--deg-rev));
+  transform-origin: 100% 100%;
+
+  clip-path: shape(
+    from 0vw 0vw,
+    line to calc(var(--w-a) - var(--h)) 0vw,
+    line to var(--w-a) var(--h),
+    line to 0vw var(--h),
+    close
+  );
+  background: var(--bg);
+}
+
+.supergraphic::after {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: var(--w-b);
+
+  width: var(--w-c);
+  height: var(--h);
+
+  /* bottom: calc(var(--w-b) / sqrt(2)); */
+  /* right: calc(var(--w-b) - var(--w-b) / sqrt(2) + var(--h-b) / sqrt(2)); */
+  transform: rotate(var(--deg-rev));
+  transform-origin: 0% 0%;
+  clip-path: shape(
+    from 0vw 0vw,
+    line to var(--w-c) 0vw,
+    line to var(--w-c) var(--h),
+    line to var(--h) var(--h),
+    close
+  );
+  background: var(--bg);
+}
+
+/* Three Div Solution */
+.supergraphic-3div {
+  background-color: #00ffff30;
+  position: absolute;
+  display: flex;
+  width: 100%;
+  height: var(--h);
+  bottom: 0;
+  left: 0;
+}
+.supergraphic > div {
+  background-color: #00ffff30;
+  position: relative;
+}
+.supergraphic :nth-child(1) {
+  width: var(--w-a);
+  height: var(--h);
+  clip-path: shape(
+    from 0vw 0vw,
+    line to calc(var(--w-a) - var(--h)) 0vw,
+    line to var(--w-a) var(--h),
+    line to 0vw var(--h),
+    close
+  );
+}
+.supergraphic :nth-child(2) {
+  bottom: calc(var(--h-b) - var(--h));
+  width: var(--w-b);
+  height: var(--h-b);
+  transform: rotate(var(--deg));
+  transform-origin: left bottom;
+}
+.supergraphic :nth-child(3) {
+  width: var(--w-c);
+  height: var(--h);
+  bottom: calc(var(--w-b) / sqrt(2));
+  right: calc(var(--w-b) - var(--w-b) / sqrt(2) + var(--h-b) / sqrt(2));
+  right: 0;
+  clip-path: shape(
+    from 0vw 0vw,
+    line to var(--w-c) 0vw,
+    line to var(--w-c) var(--h),
+    line to var(--h) var(--h),
+    close
+  );
+}

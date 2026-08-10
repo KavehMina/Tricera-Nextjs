@@ -36,7 +36,9 @@
 
 .title-container {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1.5rem;
   width: 100%;
   padding-right: 2rem;
 }
@@ -67,6 +69,25 @@
   transform: translateY(2px);
 }
 
+.badge {
+  padding: 0.3rem 0.75rem;
+  border-radius: 1.5rem;
+  color: #94a6b1;
+  font-size: 0.82rem;
+  min-width: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.first {
+  background-color: #01885060;
+}
+.second {
+  background-color: #002c47aa;
+}
+.third {
+  background-color: #01111a;
+}
 .gradient-border {
   /* background: */
   /* linear-gradient(#000, #000) padding-box,

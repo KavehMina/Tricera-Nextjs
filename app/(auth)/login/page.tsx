@@ -17,6 +17,7 @@ const Login = () => {
   const passwordRef = useRef<HTMLInputElement>(null);
   const [activeTab, setActiveTab] = useState<string | null>("login");
   const router = useRouter();
+
   const handleLogin = async () => {
     const email = emailRef.current?.value;
     const password = passwordRef.current?.value;
@@ -29,7 +30,7 @@ const Login = () => {
         console.info(res.data.username);
         router.push("/");
       } else {
-        console.error(res.data.error);
+        console.log(res.data.error);
       }
     } catch (error) {
       console.log(error);

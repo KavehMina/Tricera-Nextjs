@@ -1,3 +1,14 @@
+.cards-header {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 2rem;
+}
+.header-inner-left {
+  display: flex;
+  gap: 1.5rem;
+}
 .cards-list {
   display: flex;
   padding: 1rem 0 2rem;

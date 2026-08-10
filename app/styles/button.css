@@ -46,6 +46,21 @@ button:disabled:hover {
   background: var(--accent-hover);
 }
 
+.btn-secondary {
+  background: transparent;
+  border-color: var(--secondary-soft);
+  color: var(--secondary);
+}
+
+.btn-secondary:hover {
+  background: var(--secondary-soft);
+  border-color: var(--secondary-hover);
+}
+
+button > img:hover {
+  background-color: transparent;
+}
+
 .btn-ghost {
   background: transparent;
   border-color: var(--accent-soft);

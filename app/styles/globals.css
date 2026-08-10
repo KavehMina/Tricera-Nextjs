@@ -83,7 +83,7 @@ a {
 }
 
 a:hover {
-  color: var(--accent);
+  color: #f5f5f5cc;
 }
 
 code {

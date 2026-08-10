@@ -10,6 +10,8 @@ import Adddialog from "./adddialog";
 import EditDialog from "./editdialog";
 import DeleteDialog from "./deletedialog";
 import Loading from "@/app/components/loading";
+import Image from "next/image";
+import Link from "next/link";
 
 const Cards = () => {
   const [cards, setCards] = useState<Card[]>([]);
@@ -48,10 +50,20 @@ const Cards = () => {
       <main>
         <Loading isLoading={isLoading}></Loading>
         <div className="container--wide">
-          <div className="header">
-            <h2>
-              {deck.title} <code> {cards.length}</code>
-            </h2>
+          <div className="cards-header">
+            <div className="header-inner-left">
+              <Link href={"/decks"} style={{ display: "flex" }}>
+                <Image
+                  src={"/icons/back.svg"}
+                  alt=""
+                  width={35}
+                  height={35}
+                ></Image>
+              </Link>
+
+              <h2>{deck.title}</h2>
+              <div className="badge second">{cards.length}</div>
+            </div>
             <button className="btn-primary" onClick={() => setIsAddOpen(true)}>
               Add new card
             </button>

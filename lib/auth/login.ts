@@ -6,10 +6,9 @@ import { setSession } from "./session"
 export async function login(email: string, password: string) {
     "use server";
 
-    if (!email || !password) return;
-
     const user = await prisma.user.findUnique({ where: { email } });
-    if (!user || !(await verifyPassword(password, user.passwordHash))) return;
+    if (!user) return "User not found"
+    if (!(await verifyPassword(password, user.passwordHash))) return "Incorrect parameter(s)"
 
     await setSession(user.id);
     return user

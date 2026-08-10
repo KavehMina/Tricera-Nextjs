@@ -53,13 +53,14 @@ const Decks = () => {
             {!isLoading && decks.length != 0 ? (
               decks
                 .sort((a, b) => (a.createdAt > b.createdAt ? -1 : 1))
-                .map((deck) => {
+                .map((deck, index) => {
                   return (
                     <Listitem
                       deck={deck}
                       onEdit={() => setEditItem(deck)}
                       onDelete={() => setDeleteItem(deck)}
                       key={deck.id}
+                      idx={index}
                     ></Listitem>
                   );
                 })

@@ -7,25 +7,39 @@ type prop = {
   deck: Deck;
   onEdit: () => void;
   onDelete: () => void;
+  idx: number;
 };
-const Listitem = ({ deck, onEdit, onDelete }: prop) => {
+const Listitem = ({ deck, onEdit, onDelete, idx }: prop) => {
+  function setBadgeColor() {
+    switch (idx % 3) {
+      case 1:
+        return "first badge";
+      case 2:
+        return "second badge";
+      case 0:
+        return "third badge";
+      default:
+        return "";
+    }
+  }
   return (
     <Link href={`/decks/${deck.id}`} className="decks-list-item">
       <div className="title-container">
         <span>{deck.title}</span>
-        <span>
-          [{deck._count?.cards ?? 0}] card{deck._count?.cards == 1 ? "" : "s"}
-        </span>
+        <div className={setBadgeColor()}>
+          {deck._count?.cards ?? 0}
+          {/* [{deck._count?.cards ?? 0}] card{deck._count?.cards == 1 ? "" : "s"} */}
+        </div>
       </div>
       <div className="buttons-container">
         <button
-          className="btn-ghost btn-sm"
+          className="btn-secondary btn-sm"
           onClick={(e) => {
             e.preventDefault();
             onEdit();
           }}
         >
-          Edit{" "}
+          {/* Edit{" "} */}
           <Image src={"/icons/edit.svg"} alt="" width={25} height={25}></Image>
         </button>
         <button
@@ -35,7 +49,7 @@ const Listitem = ({ deck, onEdit, onDelete }: prop) => {
             onDelete();
           }}
         >
-          Delete{" "}
+          {/* Delete{" "} */}
           <Image
             src={"/icons/delete.svg"}
             alt=""

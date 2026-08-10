@@ -12,6 +12,7 @@ export async function POST(request: NextRequest) {
       );
     }
     const res = await login(email, password);
+    if (typeof res == "string") return Response.toJson(false, { error: res })
     return Response.toJson(true, res);
   } catch (error) {
     console.error("Error logging in:", error);

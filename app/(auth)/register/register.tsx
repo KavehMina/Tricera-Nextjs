@@ -1,14 +1,12 @@
 "use client";
 
+import { PasswordInput } from "@mantine/core";
 import { useRouter } from "next/navigation";
 import { useRef } from "react";
-import { User } from "@/lib/models/user";
-import Request from "../../utils/request";
 import { HTTPMethods } from "@/app/utils/consts";
 import detectEnter from "@/app/utils/detectEnter";
-import Image from "next/image";
-
-import { PasswordInput } from "@mantine/core";
+import Request from "@/app/utils/request";
+import { User } from "@/lib/models/user";
 import "@/app/styles/globals.css";
 import VisibilityToggleIcon from "@/app/utils/visibilityToggle";
 

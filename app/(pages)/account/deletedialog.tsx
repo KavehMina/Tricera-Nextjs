@@ -1,11 +1,12 @@
-import { HTTPMethods } from "@/app/utils/consts";
-import Request from "@/app/utils/request";
-import VisibilityToggleIcon from "@/app/utils/visibilityToggle";
-import { User } from "@/lib/models/user";
 import { Modal, PasswordInput } from "@mantine/core";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useRef } from "react";
+import { HTTPMethods } from "@/app/utils/consts";
+import Request from "@/app/utils/request";
+import VisibilityToggleIcon from "@/app/utils/visibilityToggle";
+import { User } from "@/lib/models/user";
+
 type props = {
   opened: boolean;
   onClose: () => void;

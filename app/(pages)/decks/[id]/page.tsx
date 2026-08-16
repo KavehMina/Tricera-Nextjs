@@ -1,17 +1,17 @@
 "use client";
-import { useEffect, useState } from "react";
-import Request from "../../../utils/request";
-import { Card } from "@/lib/models/card";
-import { Deck } from "@/lib/models/deck";
-import { HTTPMethods, InitialDeck } from "@/app/utils/consts";
-import CardItem from "@/app/components/card";
-import "@/app/styles/globals.css";
-import Adddialog from "./adddialog";
-import EditDialog from "./editdialog";
-import DeleteDialog from "./deletedialog";
-import Loading from "@/app/components/loading";
 import Image from "next/image";
 import Link from "next/link";
+import { useEffect, useState } from "react";
+import CardItem from "@/app/components/card";
+import Loading from "@/app/components/loading";
+import { HTTPMethods, InitialDeck } from "@/app/utils/consts";
+import Request from "@/app/utils/request";
+import { Card } from "@/lib/models/card";
+import { Deck } from "@/lib/models/deck";
+import Adddialog from "./adddialog";
+import DeleteDialog from "./deletedialog";
+import EditDialog from "./editdialog";
+import "@/app/styles/globals.css";
 
 const Cards = () => {
   const [cards, setCards] = useState<Card[]>([]);

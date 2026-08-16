@@ -1,6 +1,6 @@
+import { HeadlessMantineProvider } from "@mantine/core";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { HeadlessMantineProvider } from "@mantine/core";
 import { theme } from "./styles/theme";
 import "./styles/globals.css";
 

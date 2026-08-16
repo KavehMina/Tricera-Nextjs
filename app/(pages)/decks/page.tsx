@@ -1,16 +1,16 @@
 "use client";
-
-import { useEffect, useState } from "react";
-import Request from "@/app/utils/request";
 import { useRouter } from "next/navigation";
-import { Deck } from "@/lib/models/deck";
-import { HTTPMethods } from "@/app/utils/consts";
+import { useEffect, useState } from "react";
 import Listitem from "@/app/components/listitem";
+import { HTTPMethods } from "@/app/utils/consts";
+import Request from "@/app/utils/request";
+import { Deck } from "@/lib/models/deck";
 import "@/app/styles/globals.css";
-import EditDialog from "./editdialog";
-import DeleteDialog from "./deletedialog";
-import AddDialog from "./adddialog";
 import Loading from "@/app/components/loading";
+import AddDialog from "./adddialog";
+import DeleteDialog from "./deletedialog";
+import EditDialog from "./editdialog";
+
 const Decks = () => {
   const [decks, setDecks] = useState<Deck[]>([]);
   const [editItem, setEditItem] = useState<Deck | null>(null);

@@ -1,7 +1,7 @@
-import { Card } from "@/lib/models/card";
 import { Menu } from "@mantine/core";
-import { Dispatch, SetStateAction, useState } from "react";
 import Image from "next/image";
+import { Dispatch, SetStateAction, useState } from "react";
+import { Card } from "@/lib/models/card";
 
 type prop = {
   card: Card;

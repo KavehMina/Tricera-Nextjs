@@ -1,12 +1,13 @@
-import { Deck } from "@/lib/models/deck";
 import { Modal } from "@mantine/core";
-import "@/app/styles/globals.css";
-import Request from "@/app/utils/request";
-import { HTTPMethods } from "@/app/utils/consts";
+import { useDisclosure } from "@mantine/hooks";
 import Image from "next/image";
 import { Dispatch, SetStateAction, useRef, useState } from "react";
 import Snackbar from "@/app/components/snackbar";
-import { useDisclosure } from "@mantine/hooks";
+import { HTTPMethods } from "@/app/utils/consts";
+import Request from "@/app/utils/request";
+import { Deck } from "@/lib/models/deck";
+import "@/app/styles/globals.css";
+
 type props = {
   opened: boolean;
   deck: Deck | null;

@@ -1,11 +1,11 @@
 import { Modal } from "@mantine/core";
+import { useDisclosure } from "@mantine/hooks";
 import { Dispatch, SetStateAction, useRef, useState } from "react";
-import { Deck } from "@/lib/models/deck";
-import Request from "@/app/utils/request";
 import { HTTPMethods } from "@/app/utils/consts";
+import Request from "@/app/utils/request";
+import { Deck } from "@/lib/models/deck";
 import "@/app/styles/globals.css";
 import Image from "next/image";
-import { useDisclosure } from "@mantine/hooks";
 import Snackbar from "@/app/components/snackbar";
 
 type props = {

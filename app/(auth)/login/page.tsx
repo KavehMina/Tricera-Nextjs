@@ -1,16 +1,15 @@
 "use client";
 
+import { PasswordInput, Tabs } from "@mantine/core";
 import { useRouter } from "next/navigation";
-import { useState, useRef } from "react";
-import { User } from "@/lib/models/user";
-import Request from "../../utils/request";
+import { useRef, useState } from "react";
 import { HTTPMethods } from "@/app/utils/consts";
-import Register from "../register/register";
 import detectEnter from "@/app/utils/detectEnter";
-
-import { Tabs, PasswordInput } from "@mantine/core";
-import "@/app/styles/globals.css";
+import Request from "@/app/utils/request";
 import VisibilityToggleIcon from "@/app/utils/visibilityToggle";
+import type { User } from "@/lib/models/user";
+import "@/app/styles/globals.css";
+import Register from "../register/register";
 
 const Login = () => {
   const emailRef = useRef<HTMLInputElement>(null);
@@ -42,7 +41,7 @@ const Login = () => {
       <div className="tabs-container">
         <div className="auth-brand">
           <h1>Flashcards</h1>
-          <p>{activeTab == "login" ? "Sign in" : "Sign up"} to continue</p>
+          <p>{activeTab === "login" ? "Sign in" : "Sign up"} to continue</p>
         </div>
         <Tabs value={activeTab} onChange={setActiveTab} defaultValue="login">
           <Tabs.List>

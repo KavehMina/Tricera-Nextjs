@@ -1,4 +1,5 @@
 import "@/app/styles/globals.css";
+
 type prop = {
   isLoading: boolean;
 };

@@ -1,5 +1,5 @@
-import { clearSession } from "./session"
+import { clearSession } from './session'
 
 export default async function logout() {
-    await clearSession();
+  await clearSession()
 }

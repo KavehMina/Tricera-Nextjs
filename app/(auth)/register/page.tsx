@@ -2,9 +2,9 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { HTTPMethods } from "@/app/utils/consts";
 import { User } from "@/lib/models/user";
 import Request from "../../utils/request";
-import { HTTPMethods } from "@/app/utils/consts";
 
 const Register = () => {
   const [username, setUsername] = useState("");

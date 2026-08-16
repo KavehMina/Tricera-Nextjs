@@ -2,13 +2,12 @@
 import { Modal } from "@mantine/core";
 import { useDisclosure } from "@mantine/hooks";
 import { Dispatch, SetStateAction, useRef, useState } from "react";
-import { Deck } from "@/lib/models/deck";
 import { HTTPMethods } from "@/app/utils/consts";
 import Request from "@/app/utils/request";
-// import detectEnter from "@/app/utils/detectEnter";
 import "@/app/styles/globals.css";
-import Snackbar from "@/app/components/snackbar";
 import Image from "next/image";
+import Snackbar from "@/app/components/snackbar";
+import { Deck } from "@/lib/models/deck";
 
 type props = {
   opened: boolean;

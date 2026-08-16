@@ -1,10 +1,10 @@
 "use client";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { User } from "@/lib/models/user";
 import { HTTPMethods } from "../utils/consts";
 import Request from "../utils/request";
-import Link from "next/link";
 import "@/app/styles/globals.css";
 
 const Navbar = () => {

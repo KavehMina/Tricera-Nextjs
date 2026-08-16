@@ -1,5 +1,5 @@
-import { Deck } from "@/lib/models/deck";
 import Link from "next/link";
+import { Deck } from "@/lib/models/deck";
 import "@/app/styles/globals.css";
 import Image from "next/image";
 

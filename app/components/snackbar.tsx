@@ -1,5 +1,6 @@
 import { Dialog } from "@mantine/core";
 import "@/app/styles/dialog.css";
+
 type prop = {
   opened: boolean;
   close: () => void;

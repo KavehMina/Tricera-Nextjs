@@ -116,7 +116,7 @@ fieldset {
 .loader {
   width: 100%;
   height: var(--loading-h);
-  background: linear-gradient(var(--accent) 0 0) 0/0% no-repeat transparent;
+  background: linear-gradient(var(--accent) 0 0) 0 / 0% no-repeat transparent;
   animation: l1 0.4s infinite linear;
 }
 .loader-filler {

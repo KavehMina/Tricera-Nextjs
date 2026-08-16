@@ -1,15 +1,15 @@
-
-import { prisma } from "../db"
-import { verifyPassword } from "./password"
-import { setSession } from "./session"
+import { prisma } from '../db'
+import { verifyPassword } from './password'
+import { setSession } from './session'
 
 export async function login(email: string, password: string) {
-    "use server";
+  'use server'
 
-    const user = await prisma.user.findUnique({ where: { email } });
-    if (!user) return "User not found"
-    if (!(await verifyPassword(password, user.passwordHash))) return "Incorrect parameter(s)"
+  const user = await prisma.user.findUnique({ where: { email } })
+  if (!user) return 'User not found'
+  if (!(await verifyPassword(password, user.passwordHash)))
+    return 'Incorrect parameter(s)'
 
-    await setSession(user.id);
-    return user
+  await setSession(user.id)
+  return user
 }
